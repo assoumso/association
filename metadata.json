@@ -1,0 +1,6 @@
+{
+  "name": "AssociaMutual",
+  "description": "Application complète de gestion des membres, cotisations, prêts, assemblées et suivi comptable pour les associations et mutuelles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
